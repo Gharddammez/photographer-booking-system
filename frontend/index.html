@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Book My Shoot</title>
+    <!-- <link rel="icon" type="image/png" href="./Book My Shoot (1).png"> -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato&family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/index.css" />
+    <link rel="stylesheet" href="./styles/loader.css" />
+    <script src="./scripts/loader.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo_name">
+        <a href="">
+          <img src="./images/logo.png" alt="" />
+        </a>
+      </div>
+      <div class="nav-contents">
+        <a href="">For Photographers</a>
+        <a href="">How it works</a>
+        <a id="login" href="login.html">Login</a>
+        <!-- <a href="#" id="signup-link">Login <ion-icon name="caret-down-outline"></ion-icon></a>
+            <div id="dropdown-menu" style="display: none;">
+                <a href="login.html">Login as client</a>
+                <a href="photographer_details.html">Apply for photographer</a>
+            </div> -->
+        <a id="signup" href="signup.html">Sign up</a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </div>
+    </nav>
+    <div class="bg_image">
+      <video
+        class="background-feature-video"
+        src="./admin_img/Book_My_Shoot.mp4"
+        autoplay="autoplay"
+        loop="loop"
+        preload="auto"
+        muted="true"
+      ></video>
+    </div>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+    </div>
+    <!-- Loader End -->
+    <div class="overlay_booking">
+      <h1>Book the best photographer for you</h1>
+      <form>
+        <select id="occassion">
+          <option value="" selected disabled>What you need photographed</option>
+          <option value="children">Children</option>
+          <option value="family">Family</option>
+          <option value="corporate">Corporate</option>
+          <option value="enagagement">Engagement</option>
+          <option value="event">Event</option>
+          <option value="product">Product</option>
+        </select>
+        <br />
+        <input type="date" id="date" /> <br />
+        <select id="duration">
+          <option value="anytime">Anytime</option>
+          <option value="4hours">4 Hours</option>
+          <option value="5hour">5 Hour</option>
+          <option value="6hours">6 Hour</option>
+          <option value="more">More than 6 Hours...</option>
+        </select>
+        <br />
+        <select id="location">
+          ><option value="Ahero">Ahero</option>
+<option value="AthiRiver">Athi River</option>
+<option value="Awasi">Awasi</option>
+<option value="Bamburi">Bamburi</option>
+<option value="Baringo">Baringo</option>
+<option value="Baricho">Baricho</option>
+<option value="Bissil">Bissil</option>
+<option value="Bomet">Bomet</option>
+<option value="Bondo">Bondo</option>
+<option value="Bungoma">Bungoma</option>
+<option value="Bura">Bura</option>
+<option value="Busia">Busia</option>
+<option value="Butere">Butere</option>
+<option value="Chaka">Chaka</option>
+<option value="Changamwe">Changamwe</option>
+<option value="Chuka">Chuka</option>
+<option value="Dadaab">Dadaab</option>
+<option value="Diani">Diani</option>
+<option value="EldamaRavine">Eldama Ravine</option>
+<option value="Eldoret">Eldoret</option>
+<option value="Emali">Emali</option>
+<option value="Embu">Embu</option>
+<option value="Funyula">Funyula</option>
+<option value="Garissa">Garissa</option>
+<option value="Garsen">Garsen</option>
+<option value="Gilgil">Gilgil</option>
+<option value="Githurai">Githurai</option>
+<option value="Habaswein">Habaswein</option>
+<option value="Hola">Hola</option>
+<option value="HomaBay">Homa Bay</option>
+<option value="Isiolo">Isiolo</option>
+<option value="Iten">Iten</option>
+<option value="Juja">Juja</option>
+<option value="Kabarnet">Kabarnet</option>
+<option value="Kajiado">Kajiado</option>
+<option value="Kakamega">Kakamega</option>
+<option value="Kaloleni">Kaloleni</option>
+<option value="Kangundo">Kangundo</option>
+<option value="Kapenguria">Kapenguria</option>
+<option value="Kapsabet">Kapsabet</option>
+<option value="Kapsowar">Kapsowar</option>
+<option value="Karatina">Karatina</option>
+<option value="Karuri">Karuri</option>
+<option value="Kericho">Kericho</option>
+<option value="Kerugoya">Kerugoya</option>
+<option value="Kiambu">Kiambu</option>
+<option value="Kibwezi">Kibwezi</option>
+<option value="Kikuyu">Kikuyu</option>
+<option value="Kilgoris">Kilgoris</option>
+<option value="Kilifi">Kilifi</option>
+<option value="Kimilili">Kimilili</option>
+<option value="Kipkelion">Kipkelion</option>
+<option value="KiriaIni">Kiria-ini</option>
+<option value="Kisii">Kisii</option>
+<option value="Kisumu">Kisumu</option>
+<option value="Kitale">Kitale</option>
+<option value="Kitengela">Kitengela</option>
+<option value="Kitui">Kitui</option>
+<option value="Kituu">Kituu</option>
+<option value="Kongowea">Kongowea</option>
+<option value="Konza">Konza</option>
+<option value="Kutus">Kutus</option>
+<option value="Kwale">Kwale</option>
+<option value="Laikipia">Laikipia</option>
+<option value="Lamu">Lamu</option>
+<option value="Langata">Langata</option>
+<option value="Litein">Litein</option>
+<option value="Lodwar">Lodwar</option>
+<option value="Lokichogio">Lokichogio</option>
+<option value="Lolgorian">Lolgorian</option>
+<option value="Londiani">Londiani</option>
+<option value="Lungalunga">Lungalunga</option>
+<option value="Machakos">Machakos</option>
+<option value="Makindu">Makindu</option>
+<option value="Malaba">Malaba</option>
+<option value="Malindi">Malindi</option>
+<option value="Mandera">Mandera</option>
+<option value="Maragua">Maragua</option>
+<option value="Maralal">Maralal</option>
+<option value="Mariakani">Mariakani</option>
+<option value="Marsabit">Marsabit</option>
+<option value="Masalani">Masalani</option>
+<option value="Matuu">Matuu</option>
+<option value="Meru">Meru</option>
+<option value="Migori">Migori</option>
+<option value="Mlolongo">Mlolongo</option>
+<option value="Mombasa">Mombasa</option>
+<option value="Moyale">Moyale</option>
+<option value="MtitoAndei">Mtito Andei</option>
+<option value="Mtwapa">Mtwapa</option>
+<option value="Muhoroni">Muhoroni</option>
+<option value="Mumias">Mumias</option>
+<option value="Muranga">Muranga</option>
+<option value="Mutomo">Mutomo</option>
+<option value="Mwingi">Mwingi</option>
+<option value="Nairobi">Nairobi</option>
+<option value="Naivasha">Naivasha</option>
+<option value="Nakuru">Nakuru</option>
+<option value="Namanga">Namanga</option>
+<option value="NandiHills">Nandi Hills</option>
+<option value="Nanyuki">Nanyuki</option>
+<option value="Narok">Narok</option>
+<option value="Navakholo">Navakholo</option>
+<option value="Ngong">Ngong</option>
+<option value="Ngara">Ngara</option>
+<option value="Njoro">Njoro</option>
+<option value="Nkubu">Nkubu</option>
+<option value="Nyahururu">Nyahururu</option>
+<option value="Nyamira">Nyamira</option>
+<option value="Nyeri">Nyeri</option>
+<option value="Ogembo">Ogembo</option>
+<option value="Othaya">Othaya</option>
+<option value="Oyugis">Oyugis</option>
+<option value="PortVictoria">Port Victoria</option>
+<option value="Rhamu">Rhamu</option>
+<option value="Rongo">Rongo</option>
+<option value="Rumuruti">Rumuruti</option>
+<option value="Sabatia">Sabatia</option>
+<option value="Sagana">Sagana</option>
+<option value="Samburu">Samburu</option>
+<option value="SaritCentre">Sarit Centre</option>
+<option value="Siaya">Siaya</option>
+<option value="Sindo">Sindo</option>
+<option value="Sotik">Sotik</option>
+<option value="SultanHamud">Sultan Hamud</option>
+<option value="Tala">Tala</option>
+<option value="Taveta">Taveta</option>
+<option value="Thika">Thika</option>
+<option value="Timau">Timau</option>
+<option value="Tinderet">Tinderet</option>
+<option value="Ukunda">Ukunda</option>
+<option value="Umoja">Umoja</option>
+<option value="Vihiga">Vihiga</option>
+<option value="Voi">Voi</option>
+<option value="Wajir">Wajir</option>
+<option value="Watamu">Watamu</option>
+<option value="Webuye">Webuye</option>
+<option value="Wote">Wote</option>
+<option value="Yala">Yala</option>
+          <option value="Zunheboto">Zunheboto</option>
+        </select>
+        <br />
+        <input type="submit" value="Find Your Photographer" />
+      </form>
+    </div>
+    <div class="static_book">
+      <h2>Book Photographers You Can Trust</h2>
+      <div class="trust">
+        <div>
+          <p>
+            <img
+              src="https://www.photobooker.com/about/wp-content/uploads/2020/07/noun_Shield_1758122.svg"
+              alt=""
+            />
+          </p>
+          <p>Handpicked and vetted photographers</p>
+        </div>
+        <div>
+          <p>
+            <img
+              src="https://www.photobooker.com/about/wp-content/uploads/2020/08/noun_Smile_2117232.gif"
+              alt=""
+            />
+          </p>
+          <p>Satisfaction guranteed</p>
+        </div>
+        <div>
+          <p>
+            <img
+              src="https://www.photobooker.com/about/wp-content/uploads/2020/07/noun_review_2304128.svg"
+              alt=""
+            />
+          </p>
+          <p>Trusted by many</p>
+        </div>
+      </div>
+    </div>
+    <div class="how_it_works">
+      <div class="steps_to_book">
+        <h2>Capture your moments in <span> 3 easy steps</span></h2>
+        <br />
+        <div>
+          <p>
+            <span><ion-icon name="search-circle-outline"></ion-icon></span
+            ><b>Find your photographer</b>
+          </p>
+          <p>
+            Search your local photographers. Quickly find one that's just right
+            for your occasion, and near you. Browse their work and save your
+            favorites.
+          </p>
+        </div>
+        <br />
+        <div>
+          <p>
+            <span><ion-icon name="calendar-outline"></ion-icon></span
+            ><b>Save the date</b>
+          </p>
+          <p>
+            Once you've selected your photographer it's easy to book online 24/7
+            with a few simple clicks. get everything set beforehand, so you can
+            relax on the big day.
+          </p>
+        </div>
+        <br />
+        <div>
+          <p>
+            <span><ion-icon name="happy-outline"></ion-icon></span
+            ><b>Share the smiles</b>
+          </p>
+          <p>
+            Stay connected with your photographer before, during and after the
+            shoot. After they've captured the magic of your big day you can
+            choose from several easy options to share.
+          </p>
+        </div>
+      </div>
+      <div class="images">
+        <img src="./bms_static.png" alt="" />
+      </div>
+    </div>
+    <div class="index_reviews">
+      <div>
+        <span>Rithik says</span>
+        <p>
+          <span>"</span> I love that you can review photographers portfolios and
+          bios to see if the style is compatible with that you have in mind.
+          <span>"</span>
+        </p>
+      </div>
+      <div>
+        <span>Krishna says</span>
+        <p>
+          <span>"</span> The site is simple to navigate, and it provides
+          detailed information about the booking process.<span>"</span>
+        </p>
+      </div>
+      <div>
+        <span>Shreya says</span>
+        <p>
+          <span>"</span> I really liked how fun and quick our photographer was
+          to work with. He made us feel comfortable and we loved how he tried to
+          get the best photos of us!<span>"</span>
+        </p>
+      </div>
+    </div>
+    <div class="photographer_join">
+      <img src="./photographer_join.png" alt="" />
+      <button id="signup_btm">Sign Up</button>
+    </div>
+    <!-- <div id="signup_index_btn">
+        <button>Sign Up</button>
+    </div> -->
+    <footer>
+      <div>
+        <ul>
+          <li>Blog</li>
+          <li>Support</li>
+          <li>Terms</li>
+          <li>Privacy</li>
+        </ul>
+      </div>
+      <div>
+        <ion-icon name="logo-facebook"></ion-icon>
+        <ion-icon name="logo-instagram"></ion-icon>
+        <ion-icon name="logo-twitter"></ion-icon>
+        <span> | © 2023 Book My Shoot</span>
+      </div>
+    </footer>
+  </body>
+</html>
+<script src="./scripts/index.js"></script>
